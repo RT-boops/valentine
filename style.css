@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  transition: background 0.8s ease;
+}
+
+.container {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: rgb(202, 58, 58);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  color: #ffffff; /* ← любой цвет */
+}
+
+p {
+  font-size: 1.3em;
+  margin-bottom: 30px;
+  color: #ffffff; /* ← любой цвет */
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 30px;
+  background: rgb(75, 75, 192);
+  color: #ffffff;
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Сердечки */
+.hearts span {
+  position: absolute;
+  color: rgba(204, 37, 37, 0.8);
+  font-size: 20px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+body {
+  transition: background 0.8s ease;
+}
+
+h1, p {
+  transition: color 0.5s ease;
+}
